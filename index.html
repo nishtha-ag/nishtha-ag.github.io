@@ -1,0 +1,203 @@
+<!-- Personal academic website for Nishtha Agarwal.
+     To update: edit the text below and push to GitHub.
+     Photo: add a square image named photo.jpg next to this file. Until then, your initials show. -->
+<title>Nishtha Agarwal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Nishtha Agarwal, University of Washington. Research on socially aligned, safe and fair large language models.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work, quiet and elegant: a classic academic homepage
+   IDEA a fine letterpress calling card: one serif, pastel paper, hairline rules
+   PICTURE the portrait in a soft lavender frame at the head of the side column
+   COLOUR pale lilac paper, deep plum ink, lavender, blush and sage pastels
+   TYPE Times New Roman throughout, contrast by size and italics
+   LAYOUT laptop: sticky side column with photo and links, content on the right; phone: photo and name on top, content below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17141c);--ink:light-dark(#2b2233,#ede7f3);--soft:light-dark(#6b6075,#b7adc2);--rule:light-dark(#e6deef,#332b3d);--plum:light-dark(#6a4a8c,#c9b2e6);--lav:light-dark(#ece4f6,#251f2f);--blush:light-dark(#f8e6ea,#2e2026);--sage:light-dark(#e4efe6,#1d2a22);--side:light-dark(#f3eef9,#1e1a25)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Times New Roman",Times,serif;overflow-x:clip}
+a{color:var(--plum);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--plum) 35%,transparent)}
+a:hover{border-bottom-color:var(--plum)}
+.page{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1120px;margin:0 auto;min-height:100vh}
+aside{background:var(--side);padding:56px 36px 40px;border-right:1px solid var(--rule)}
+.sticky{position:sticky;top:48px}
+.photo{width:190px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--lav);display:grid;place-items:center;border:6px solid var(--bg);box-shadow:0 0 0 1px var(--rule)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo span{font-size:60px;font-style:italic;color:var(--plum)}
+h1{font-weight:400;font-size:40px;line-height:1.08;letter-spacing:-.01em;margin:26px 0 8px}
+.role{font-style:italic;color:var(--soft);margin:0 0 22px;font-size:17px;line-height:1.45}
+.contact{list-style:none;margin:0;padding:18px 0 0;border-top:1px solid var(--rule);font-size:17px}
+.contact li{padding:4px 0}
+nav.toc{margin-top:24px;padding-top:18px;border-top:1px solid var(--rule)}
+nav.toc a{display:block;border:0;padding:5px 0;color:var(--soft);font-size:17px}
+nav.toc a:hover{color:var(--plum)}
+main{padding:56px max(5vw,16px,env(safe-area-inset-right,0px)) 40px 64px;background:var(--bg)}
+@media(min-width:761px){body{background:linear-gradient(90deg,var(--side) 50%,var(--bg) 50%)}}
+section{margin-bottom:52px}
+h2{font-weight:400;font-size:30px;line-height:1.15;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+h2 em{color:var(--plum)}
+.about p{margin:0 0 16px;max-width:66ch}
+.about p:first-child{font-size:21px;line-height:1.5}
+.projects{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.sub{font-weight:400;font-style:italic;font-size:21px;color:var(--plum);margin:26px 0 2px}
+.note{font-size:14px;font-style:italic;color:var(--soft);margin:6px 0 0}
+.proj .authors{margin:10px 0 0;font-size:15px;color:var(--soft)}
+.proj .authors b{color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:32px;padding:0 14px;border:1px solid var(--plum);border-radius:999px;font-size:15px;color:var(--plum)}
+.btn:hover{background:var(--lav)}
+.btn.soon{border-style:dashed;opacity:.7}
+.roles{list-style:none;margin:0;padding:0}
+.roles li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.roles li:last-child{border-bottom:0}
+.roles .top{display:flex;justify-content:space-between;gap:16px}
+.roles .top span{font-style:italic;color:var(--soft);white-space:nowrap}
+.roles p{margin:4px 0 0;font-size:16px;color:var(--soft);max-width:66ch}
+.proj{border-radius:14px;padding:20px 22px}
+.proj:nth-child(1){background:var(--lav)}
+.proj:nth-child(2){background:var(--blush)}
+.proj:nth-child(3){background:var(--sage)}
+.proj h3{font-weight:700;font-size:19px;line-height:1.3;margin:0 0 8px}
+.proj .when{display:block;font-style:italic;color:var(--soft);font-size:15px;margin-bottom:8px}
+.proj p{margin:0;font-size:16px;line-height:1.5}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:16px 0 18px;border-bottom:1px solid var(--rule)}
+.pubs li:last-child{border-bottom:0}
+.pubs h3{font-weight:700;font-size:19px;line-height:1.35;margin:0 0 6px}
+.pubs .authors{margin:0;color:var(--soft);font-size:16px;line-height:1.5}
+.pubs .me{color:var(--ink);font-weight:700}
+.pubs .venue{margin:6px 0 0;font-style:italic;font-size:16px}
+.pill{display:inline-block;font-style:normal;font-size:14px;padding:1px 11px;border-radius:999px;background:var(--lav);color:var(--plum);margin-left:6px;white-space:nowrap}
+.pill.blush{background:var(--blush)}
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.awards li:last-child{border-bottom:0}
+.awards span{font-style:italic;color:var(--soft);white-space:nowrap}
+footer{color:var(--soft);font-size:15px;font-style:italic;border-top:1px solid var(--rule);padding-top:18px}
+@media(max-width:1000px){.projects{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){
+.page{grid-template-columns:minmax(0,1fr)}
+aside{border-right:0;border-bottom:1px solid var(--rule);padding:40px max(5vw,16px,env(safe-area-inset-left,0px)) 28px}
+.sticky{position:static;display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 22px;align-items:center}
+.photo{width:120px;grid-row:span 2;border-width:4px}
+.photo span{font-size:40px}
+h1{font-size:34px;margin:0 0 4px;align-self:end}
+.role{margin:0;align-self:start;font-size:16px}
+.contact,nav.toc{grid-column:1/-1}
+nav.toc{display:flex;flex-wrap:wrap;gap:0 18px}
+main{padding:36px max(5vw,16px,env(safe-area-inset-right,0px)) 32px max(5vw,16px,env(safe-area-inset-left,0px))}
+.about p:first-child{font-size:19px}
+}
+</style>
+
+<div class="page">
+  <aside>
+    <div class="sticky">
+      <div class="photo"><img src="photo.jpg" alt="Nishtha Agarwal" onerror="this.remove();this.parentNode.insertAdjacentHTML('beforeend','<span>NA</span>')"></div>
+      <h1>Nishtha Agarwal</h1>
+      <p class="role">M.S. in Artificial Intelligence &amp; Data Science<br>University of Washington, Seattle</p>
+      <ul class="contact">
+        <li><a href="cv.pdf">Curriculum vitae</a></li>
+        <!-- Add your own links, e.g.
+        <li><a href="mailto:you@uw.edu">you@uw.edu</a></li>
+        <li><a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a></li>
+        <li><a href="https://github.com/YOUR_USERNAME">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/YOUR_HANDLE">LinkedIn</a></li> -->
+      </ul>
+      <nav class="toc">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
+        <a href="#awards">Scholarships</a>
+        <a href="#leadership">Leadership</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main>
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I am passionate about AI safety, pluralistic alignment, and the societal impacts of large language models (LLMs), with the goal of developing equitable, human-centered AI. I am equally interested in studying longitudinal effects of AI use on human agency and societal growth.</p>
+      <p>My work draws on natural language processing (NLP), data science, and statistics, typically informed by interdisciplinary perspectives from the behavioral sciences, public health, and linguistics.</p>
+      <p>I think often about the intersection of justice and technology as the world shifts toward increasingly capable AI systems, and about their impacts on global economies, power dynamics, and social structures. I am also fascinated by the role language plays in how societies evolve, and what it means for our critical thinking and collective engagement now that so much of that language is mediated by AI.</p>
+      <p>At the University of Washington, I am advised by <a href="https://faculty.washington.edu/aylin/">Aylin Caliskan</a> in the Information School. I also work with <a href="https://thmccormick.github.io/">Tyler McCormick</a> at the Center for Statistics and the Social Sciences and <a href="https://publichealth.jhu.edu/faculty/2243/li-liu">Li Liu</a> at the Johns Hopkins Bloomberg School of Public Health.</p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <h3 class="sub">Published</h3>
+      <ul class="pubs">
+        <li>
+          <h3>A Multimodal Benchmark for Evaluating Cause-of-Death Inference Using Child Health and Mortality Data</h3>
+          <p class="authors">Junhe Yang, Soumyakanti Pan, Hyun Seung Lim, Yue Chu, Yuting Guo, <span class="me">Nishtha Agarwal</span>, Varun Babbar, Gaurav Rajesh Parikh, Yiqun T. Chen, Chris A. Rees, Ziyaad Dangor, Sanjay G. Lala, Zehang Richard Li, Samuel J. Clark, Zhenke Wu, Abhirup Datta, Li Liu, Cynthia Rudin, Samuel V. Scarpino, Benjamin M. Gyori, Tyler H. McCormick</p>
+          <p class="venue">The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track</p>
+          <div class="btns"><a class="btn" href="https://www.medrxiv.org/content/10.64898/2026.07.13.26357980v1">medRxiv</a><a class="btn" href="https://openreview.net/forum?id=8qRMs3zaOJ">OpenReview</a></div>
+        </li>
+        <li>
+          <h3>Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications</h3>
+          <p class="authors"><span class="me">Nishtha Agarwal</span>, Kyra Wilson, Sanmathi Prabakar, Stephanie Balderas, Chou Chou Cheng</p>
+          <p class="venue">arXiv preprint arXiv:2611.35677, 2026</p>
+          <div class="btns"><a class="btn" href="https://arxiv.org/abs/2611.35677">arXiv</a></div>
+        </li>
+      </ul>
+      <h3 class="sub">Under review</h3>
+      <ul class="pubs">
+        <li>
+          <h3>CARF: Context-Aware Reasoning Supervision for Scientific Evidence Screening</h3>
+          <p class="authors"><span class="me">Nishtha Agarwal</span>, Adam Visokay, Astha Wahi, Kwabena Owusu Aninkora, Amy Gu, Tyler McCormick, Li Liu</p>
+          <p class="venue">Under review at the 2027 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL 2027)</p>
+          <div class="btns"><a class="btn" href="https://arxiv.org/abs/2610.38041">arXiv</a></div>
+        </li>
+      </ul>
+      <h3 class="sub">In preparation</h3>
+      <ul class="pubs">
+        <li>
+          <h3>Do LLMs adapt to the people they advise?</h3>
+          <p class="authors"><span class="me">Nishtha Agarwal</span>, Kyra Wilson, Kelly Chiu, Aylin Caliskan</p>
+          <p class="venue">Manuscript in preparation for the 2027 Annual Meeting of the Association for Computational Linguistics (ACL 2027)</p>
+        </li>
+        <li>
+          <h3>Mediexperts: A Counterfactual Framework for Evaluating Racial Bias in Clinical Decision Making by LLMs</h3>
+          <p class="authors"><span class="me">Nishtha Agarwal*</span>, Kshitish Ghate*, Oliver J. Bear Don’t Walk IV, Mona Diab, Aylin Caliskan</p>
+          <p class="venue">Working paper, 2026</p>
+          <p class="note">* Equal contribution</p>
+        </li>
+        <li>
+          <h3>Reward Modeling Towards Community-Level Normative Alignment</h3>
+          <p class="authors"><span class="me">Nishtha Agarwal</span>, Ian Yang, Yongxu Sun, Natasha Jaques</p>
+          <p class="venue">Working paper, 2026</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="talks">
+      <h2>Talks</h2>
+      <ul class="pubs">
+        <li>
+          <h3>Expert Reasoning as Textual Data for Systematic Review Screening</h3>
+          <p class="authors">Lightning talk, New Directions in Analyzing Text as Data (TADA)</p>
+          <p class="venue">University of California, Berkeley, October 2026</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Scholarships</h2>
+      <ul class="awards">
+        <li>UW Information School Dean’s Scholarship<span>2026</span></li>
+        <li>Joseph T. Tennis Endowed Fellowship in Metadata, Curation and the Structure of Information Systems<span>2026</span></li>
+        <li>Research Computing Credits Grant<span>2026</span></li>
+      </ul>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership</h2>
+      <ul class="roles">
+        <li><div class="top"><b>President, Association for Information Management Students (AIMS)</b><span>Nov 2025 – present</span></div><p>Lead strategy and annual programming for the MSIM student community, including industry networking events and professional development workshops.</p></li>
+      </ul>
+    </section>
+
+    <footer>Last updated November 2026</footer>
+  </main>
+</div>
